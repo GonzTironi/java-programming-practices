@@ -1,4 +1,5 @@
-Java Fundamentals: Control Structures Practice
+**Java Fundamentals: Control Structures Practice**
+
 A collection of 26 small Java programs I wrote while learning the fundamentals of the language: input/output, conditionals, loops, `switch`, arrays and basic algorithms.
 Each exercise lives in its own class inside the `EstructurasControl` package and can be run on its own.
 Topics covered
